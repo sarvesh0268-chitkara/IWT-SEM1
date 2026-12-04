@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #e6f0fa;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+#portal-box {
+    width: 96%;
+    margin: 15px auto;
+    background-color: #ffffff;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #004080;
+    padding: 16px;
+}
+
+.heading {
+    color: #004080;
+    font-size: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+.inner-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.inner-table th, .inner-table td {
+    border: 1px solid #004080;
+    padding: 10px;
+    text-align: center;
+}
