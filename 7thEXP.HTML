@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validated Registration Portal</title>
+</head>
+<body>
+
+    <h2 align="center">STUDENT REGISTRATION FORM (WITH HTML5 VALIDATION)</h2>
+    <hr>
+
+    <form action="#" method="POST">
+        <table border="1" cellpadding="8" cellspacing="0" align="center" width="80%">
+            <tr>
+                <td><b>First Name:</b></td>
+                <td>
+                    <input type="text" name="first_name" required minlength="2" maxlength="30" pattern="[A-Za-z]+" title="Only alphabets allowed" placeholder="e.g. ABC" style="background-color: lightblue;">
+                </td>
+                <td><b>Last Name:</b></td>
+                <td>
+                    <input type="text" name="last_name" required minlength="1" maxlength="30" pattern="[A-Za-z]+" title="Only alphabets allowed" placeholder="e.g. XYZ" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Student Roll No:</b></td>
+                <td>
+                    <input type="text" name="roll_no" required pattern="2[0-9]{9}" title="Must be a 10-digit roll number starting with 2" placeholder="2610990081" style="background-color: lightblue;">
+                </td>
+                <td><b>Username:</b></td>
+                <td>
+                    <input type="text" name="username" required minlength="5" maxlength="15" pattern="[a-zA-Z0-9_]+" title="Alphanumeric and underscores only" placeholder="ABC_XYZ81" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Account Password:</b></td>
+                <td colspan="3">
+                    <input type="password" name="password" required minlength="8" maxlength="20" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="Must contain at least 1 uppercase letter, 1 lowercase letter, and 1 number (min 8 chars)" placeholder="e.g. Pass1234" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Personal Email:</b></td>
+                <td>
+                    <input type="email" name="personal_email" required placeholder="student@gmail.com" style="background-color: lightblue;">
+                </td>
+                <td><b>Official Email:</b></td>
+                <td>
+                    <input type="email" name="official_email" required pattern="[a-z0-9._%+-]+@college\.edu$" title="Must end with @college.edu" placeholder="rollno@college.edu" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Mobile Number:</b></td>
+                <td>
+                    <input type="tel" name="mobile" required pattern="[6-9][0-9]{9}" title="Must be a valid 10-digit phone number" placeholder="9876543210" style="background-color: lightblue;">
+                </td>
+                <td><b>Emergency Contact:</b></td>
+                <td>
+                    <input type="tel" name="emergency_contact" required pattern="[6-9][0-9]{9}" title="Must be a valid 10-digit phone number" placeholder="9123456789" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Date of Birth:</b></td>
+                <td>
+                    <input type="date" name="dob" required min="2000-01-01" max="2010-12-31" style="background-color: lightblue;">
+                </td>
+                <td><b>Age (Years):</b></td>
+                <td>
+                    <input type="number" name="age" min="16" max="30" required placeholder="16 - 30" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>10th Percentage (%):</b></td>
+                <td>
+                    <input type="number" name="marks_10th" min="35" max="100" step="0.01" required placeholder="35.00 - 100.00" style="background-color: lightblue;">
+                </td>
+                <td><b>12th Percentage (%):</b></td>
+                <td>
+                    <input type="number" name="marks_12th" min="35" max="100" step="0.01" required placeholder="35.00 - 100.00" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Aadhar Number:</b></td>
+                <td>
+                    <input type="text" name="aadhar" required pattern="[0-9]{12}" title="12-digit numeric Aadhar number" placeholder="123456789012" style="background-color: lightblue;">
+                </td>
+                <td><b>Portfolio / GitHub URL:</b></td>
+                <td>
+                    <input type="url" name="portfolio" placeholder="https://github.com/username" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Father's Name:</b></td>
+                <td>
+                    <input type="text" name="father_name" required pattern="[A-Za-z ]+" title="Alphabets only" style="background-color: lightblue;">
+                </td>
+                <td><b>Mother's Name:</b></td>
+                <td>
+                    <input type="text" name="mother_name" required pattern="[A-Za-z ]+" title="Alphabets only" style="background-color: lightblue;">
+                </td>
+            </tr>
+            <tr>
+                <td><b>Gender:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="gender" value="Male" required> Male 
+                    <input type="radio" name="gender" value="Female"> Female
+                    <input type="radio" name="gender" value="Other"> Other
+                </td>
+            </tr>
+            <tr>
+                <td><b>Marital Status:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="marital_status" value="Unmarried" required checked> Unmarried 
+                    <input type="radio" name="marital_status" value="Married"> Married
+                </td>
+            </tr>
+            <tr>
+                <td><b>Course Enrolled:</b></td>
+                <td colspan="3">
+                    <select name="course" required style="background-color: lightblue;">
+                        <option value="">Select Course</option>
+                        <option value="CSE AIML">CSE AIML</option>
+                        <option value="CSE AIFT">CSE AIFT</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Hobbies:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="hobby" value="Sports"> Sports
+                    <input type="checkbox" name="hobby" value="Coding"> Coding
+                    <input type="checkbox" name="hobby" value="Music"> Music
+                    <input type="checkbox" name="hobby" value="Singing"> Singing
+                    <input type="checkbox" name="hobby" value="Dancing"> Dancing
+                    <input type="checkbox" name="hobby" value="Others"> Others
+                </td>
+            </tr>
+            <tr>
+                <td><b>Permanent Address:</b></td>
+                <td colspan="3">
+                    <textarea name="permanent_address" rows="2" cols="50" required minlength="15" maxlength="200" placeholder="Minimum 15 characters required..." style="background-color: lightblue;"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Current Address:</b></td>
+                <td colspan="3">
+                    <textarea name="current_address" rows="2" cols="50" required minlength="15" maxlength="200" placeholder="Minimum 15 characters required..." style="background-color: lightblue;"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td><b>Undertaking:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="declaration" required> 
+                    I hereby certify that all information provided is accurate and authentic.
+                </td>
+            </tr>
+            <tr>
+                <td colspan="4" align="center">
+                    <input type="submit" value="Submit Registration" style="background-color: lightblue;">
+                    <input type="reset" value="Reset Form" style="background-color: lightblue;">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>

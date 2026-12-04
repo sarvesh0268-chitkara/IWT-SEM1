@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2 align="center">PERSONAL INFORMATION FORM</h2>
+    <hr>
+
+    <form>
+        <table border="2" cellpadding="8" cellspacing="0" align="center" width="90%">
+            
+            <tr>
+                <td><b>First Name:</b></td>
+                <td><input type="text" name="First Name" required style="background-color: lightblue;"></td>
+                <td><b>Last Name:</b></td>
+                <td><input type="text" name="Last Name" required style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Password:</b></td>
+                <td colspan="3"><input type="password" name="password" required style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Personal Email:</b></td>
+                <td><input type="email" name="Personal Email" style="background-color: lightblue;"></td>
+                <td><b>Official Email:</b></td>
+                <td><input type="email" name="Official Email" style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Category:</b></td>
+                <td colspan="3"><input type="text" name="Category" style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Date of birth:</b></td>
+                <td colspan="3"><input type="date" name="DOB" style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Father's name:</b></td>
+                <td><input type="text" name="Father's name" style="background-color: lightblue;"></td>
+                <td><b>Mother's name:</b></td>
+                <td><input type="text" name="Mother's name" style="background-color: lightblue;"></td>
+            </tr>
+
+            <tr>
+                <td><b>Gender:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="gender"> Male <br>
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Marital Status:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="Marital Status"> Married <br>
+                    <input type="radio" name="Marital Status"> Unmarried <br>
+                    <input type="radio" name="Marital Status"> Divorced <br>
+                    <input type="radio" name="Marital Status"> Single Parent
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Course:</b></td>
+                <td colspan="3">
+                    <select name="course" style="background-color: lightblue;">
+                        <option>CSE AIML</option>
+                        <option>CSE AIFT</option>
+                        <option selected>CSE</option>
+                        <option>ECE</option>
+                        <option>EEE</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Hobbies:</b></td>
+                <td colspan="3">
+                    <input type="checkbox" name="hobby">Sports
+                    <input type="checkbox" name="hobby">Music
+                    <input type="checkbox" name="hobby">Singing
+                    <input type="checkbox" name="hobby">Dancing
+                    <input type="checkbox" name="hobby">Class Topper
+                    <input type="checkbox" name="hobby">Others
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Blood Group:</b></td>
+                <td colspan="3">
+                    <select name="blood_group" style="background-color: lightblue;">
+                    <option>Select</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><b>Permanent Address:</b></td>
+                <td colspan="3"><textarea name="address" rows="3" cols="50" style="background-color: lightblue;">Type here...</textarea></td>
+            </tr>
+
+            <tr>
+                <td><b>Current Address:</b></td>
+                <td colspan="3"><textarea name="address" rows="3" cols="50" style="background-color: lightblue;">Type here...</textarea></td>
+            </tr>
+
+            <tr>
+                <td><b>Hostel Facility Required:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="hostel" value="Yes"> Yes 
+                    <input type="radio" name="hostel" value="No"> No
+                </td>
+            </tr>
+            <tr>
+                <td><b>Bus / Transport Required:</b></td>
+                <td colspan="3">
+                    <input type="radio" name="transport" value="Yes"> Yes 
+                    <input type="radio" name="transport" value="No"> No
+                </td>
+            </tr>
+            <tr>
+                <td><b>Mobile Number:</b></td>
+                <td><input type="tel" name="mobile" style="background-color: lightblue;"></td>
+                <td><b>Alternate Phone:</b></td>
+                <td><input type="tel" name="alternate_phone" style="background-color: lightblue;"></td>
+            </tr>
+
+            
+            <tr>
+                <td colspan="4" align="center">
+                    <input type="submit" value="Register" style="background-color: lightblue;">
+                    <input type="reset" value="Reset" style="background-color: lightblue;">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
