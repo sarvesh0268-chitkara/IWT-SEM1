@@ -1,0 +1,1 @@
+AIM: Build a department webpage using semantic HTMLS elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
