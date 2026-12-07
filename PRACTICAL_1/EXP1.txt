@@ -1,0 +1,54 @@
+Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools   
+Program:   
+1. Client–Server Architecture:
+The Client–Server model is the basis of the modern Internet infrastructure that clearly determines what tasks are performed by clients (requesters) and what responsibilities are delegated to servers (providers).   
+Client: it is a browser that runs on the local computer of the user, for instance, Google Chrome, Mozilla Firefox, or Apple Safari. Its main purpose is to capture user requests and transform these actions into appropriate network requests to servers via the Internet and then render the requested web page content on the screen using HTML rendering engines.   
+Server: it is a remote, usually high-performance, computer application designed to store web page content at the server side. It is always waiting for any incoming HTTP requests from web browsers and responding with appropriate HTTP responses containing the requested web page content.   
+Basic Working Flow:
+The user types the website URL address.
+The browser sends out an HTTP Request toward the target web server over the network using TCP/IP protocol.
+The web server processes this request and finally sends back the corresponding HTTP Response containing the desired web page content.
+The browser displays webpage content in a human-readable format on the screen.   
+2. Hypertext Transfer Protocol (HTTP):
+Hypertext Transfer Protocol (HTTP) is a set of rules concerning the specific format of application layer network messages and the behaviour of web servers and browsers. Basically, HTTP is used to transfer any web page content, including HTML data, stylesheets, images, scripts, and plain text, from web servers to web browsers and the other way around. It is worth noting that HTTP is purely client-server and strictly request/response oriented.   
+Stateless
+The HTTP protocol does not automatically preserve any information about the previous requests or the client’s state in general. In other words, a single request sent to a web server is treated as an isolated request. The state (information about the client’s activity) is only artificially stored in cookies or session variables.   
+Connectionless
+The browser, in this case, client, establishes a connection with the remote web server to send HTTP Requests and receive HTTP Responses. After the server sends the response message to the browser, the connection is closed to free up memory and other resources on both the client and server sides.   
+3. Structure of an HTTP Request:
+Any time the browser needs to request information from a remote web server, it sends out HTTP Requests that have a specific structure and always contain three distinct parts.   
+Request Line: the first line that specifies the HTTP Request Method, the Request URL/Endpoint path, and the HTTP protocol version used.   
+Request-Headers: this part contains a set of key-value pairs that represent additional information about the browsing session.  
+Request-Body: this is an optional part that contains the data sent from the browser to the server and is mostly used for POST, PUT, and PATCH requests.   
+Common Request Methods:
+GET: this is the most commonly used HTTP method that simply tells the web server to return some specific web page content. This particular method never sends any data to the server.   
+POST: contrary to the GET method, the POST method is used to send some data to the server. For instance, when signing up for a new account, users fill out a form with their credentials, and this action triggers the POST request to the server. Also, it is worth noting that the POST method is the primary means of sending HTML form data to the server.   
+PUT: this method is similar to the POST method; however, it is used to update or replace the entire file or record on the server with new data.   
+DELETE: as the name implies, this method is used to delete a specific file or record on the server.   
+Common Request Headers:
+Host: it specifies the domain name and address of the requested document or page (for instance, Host: developer.mozilla.org).   
+User-Agent: this header field contains system and hardware information about the client browser making the request.   
+Accept: this Request Header field specifies what content types (in MIME format) the browser can accept in response to this request (for instance, text/html, image/webp, application/json, etc.).   
+4. Structure of an HTTP Response:
+The HTTP Response is the message sent from the remote server to the client browser in response to a request. The HTTP Response also has a specific structure that contains three distinct parts:-   
+Status-Line: the first line that specifies the HTTP version, the Status Code (a 3-digit number), and the Status Message (a short textual description of the Status Code).   
+Response-Headers: similar to the Request-Headers, this part of the HTTP Response contains a set of key-value pairs that represent additional information about the server.   
+Response-Body: this part of the HTTP Response contains the actual requested content, for instance, HTML code of the requested web page.   
+Common Status Codes:
+The Status Code is a 3-digit code that provides the client with information about the success or failure of its request. There are five common categories of Status Codes.   
+1xx (Informational): this class of status codes represents the fact that the server has received the request headers and is performing some actions.
+2xx (Success): this class of status codes represents the success of the client’s request, which means that the server has accepted and processed it successfully (e.g., 200 OK code).
+3xx (Redirection): this class of status codes represents some redirection-related issues, which implies that the browser has to perform an extra step to fulfill the request. For instance, there is a 301 Moved Permanently status code that informs the browser that the requested page has been moved to a different URL.
+4xx (Client Error): this class of status codes represents errors that occurred on the client’s side (e.g., 404 Not Found code).
+5xx (Server Error): this class of status codes represents errors that occurred on the server’s side (e.g., 500 Internal Server Error).   
+5. Browser Developer Tools:
+Modern browsers provide developers with an integrated set of powerful tools called Developer Tools that help them debug web pages. The Network Panel is the tool that allows developers to track the incoming and outgoing HTTP traffic.   
+Network Tab: this panel tracks all the HTTP requests sent to the server and the corresponding HTTP responses received from the server.   
+Headers Panel: this panel contains all the basic information about a specific request, including the Request URL, Request Method, Status Code, Request Headers, and Response Headers.   
+Response Panel: this panel contains the requested content (raw data) that was sent back by the server in response to a specific request.   
+6. Step-by-Step Procedure:
+Launch your preferred browser (Google Chrome, Firefox, Edge, or any other) and press the F12 button (or right-click anywhere on the web page and click the Inspect option) to open Developer Tools.   
+Click on the Network Tab on the top of the Developer Tools panel to open the Network panel.   
+Type the website URL address (https://developer.mozilla.org) in the address bar of your browser and press the Enter key. As you browse this website, the Network panel will show a detailed list of all the HTTP requests sent to the server and the corresponding HTTP responses received from the server.   
+Click on the first document request in the Network panel to see the detailed view of this request. By default, there should be three sub-panels: Headers, Preview, and Response. The Headers panel shows all the information about this request, such as the Request URL, Request Method, Status Code, Request Headers, and Response Headers. The Response panel contains the requested HTML content that the server sent back to the browser in response to this request.   
